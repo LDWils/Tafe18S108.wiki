@@ -18,7 +18,7 @@ Project End					9/04/2018
 
 Duration					21 Days
 
-##Major Activities
+## Major Activities
 
 Team Meeting 1					19/03/2018
 
