@@ -10,7 +10,6 @@ Project Dates
 		
 Major Activities
 	
-
  
 Project Members
 
