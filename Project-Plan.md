@@ -1,6 +1,4 @@
-# 5TSD – Start Finance Project Plan 
-
-# Group 08
+# 5TSD – Start Finance Project Plan Group 08
  
 ## Table Of Contents
 
