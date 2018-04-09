@@ -1,14 +1,5 @@
 # 5TSD – Start Finance Project Plan Group 08
  
-## Table Of Contents
-
-## Project Members
-## 	            
-## Project Dates
-## 		
-## Major Activities
-## 	
- 
 ## Project Members
 
 Leon Wilson 		Team Leader/Software Developer
