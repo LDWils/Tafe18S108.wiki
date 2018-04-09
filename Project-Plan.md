@@ -1,17 +1,17 @@
-5TSD – Start Finance Project Plan 
+# 5TSD – Start Finance Project Plan 
 
-Group 08
+# Group 08
  
-Table Of Contents
+## Table Of Contents
 
-Project Members
-	            
-Project Dates
-		
-Major Activities
-	
+## Project Members
+## 	            
+## Project Dates
+## 		
+## Major Activities
+## 	
  
-Project Members
+## Project Members
 
 Leon Wilson 		Team Leader/Software Developer
 
@@ -21,7 +21,7 @@ Alexandra 		Team Member/Software Developer
 
 Sechang 		Team Member/Software Developer
 
-Project Timeline
+## Project Timeline
 
 Project Start 					19/03/2018
 
