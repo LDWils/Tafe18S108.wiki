@@ -7,5 +7,7 @@
 
 ![screenshot 4](https://user-images.githubusercontent.com/36907608/38655493-1fba7930-3e54-11e8-89a0-25bea6bd0ed9.png)
 ** 3. Run program and add new info**
-**I ran the program to check that everything loading fine. First step was to add some details that would be returned back to the screen. I had some issues with the PickerDate, I changed the format and got it to work. **
-
+**I ran the program to check that everything loading fine. First step was to add some details that would be returned back to the screen. I had some issues with the PickerDate, I changed the format and got it to work. Added a new person info to make sure all results were there. **
+![screenshot 6](https://user-images.githubusercontent.com/36907608/38655705-58ee73f4-3e55-11e8-8b79-f6a9e06f2b06.png)
+**4. Deleting an entry**
+**This step was pretty straight forward, just making sure that confirmation was required to delete and that the entry was deleted.** 
