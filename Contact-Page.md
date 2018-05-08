@@ -9,6 +9,5 @@ Enter Details
  
 
 
-![capture](Capture.png)
-
+![Capture](Capture.png)
 Add
