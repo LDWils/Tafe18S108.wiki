@@ -9,6 +9,6 @@ Enter Details
  
 
 
-
+![capture](Capture.png)
 
 Add
